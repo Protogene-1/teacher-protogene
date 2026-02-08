@@ -1,0 +1,1 @@
+- [x] Update Header.jsx to use flexbox for horizontal alignment of hamburger icon and title
