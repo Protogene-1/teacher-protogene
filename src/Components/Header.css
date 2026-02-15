@@ -1,60 +1,102 @@
-/* Clean Light Theme */
-.header-wrapper {
-  background-color: #ffffff;
-  border-bottom: 1px solid #e2e8f0;
-  padding: 1rem 2rem;
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-  font-family: 'Inter', -apple-system, sans-serif;
+.site-header {
+  background: rgba(18, 18, 26, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: sticky;
+  top: 0;
+  z-index: 100;
 }
 
-.header-main {
+.header-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 16px 40px;
   display: flex;
+  align-items: center;
   justify-content: space-between;
-  align-items: center;
 }
 
-.app-logo {
-  font-size: 1.5rem;
-  font-weight: 800;
-  color: #0f172a;
-  margin: 0;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
-.stats-row {
-  display: flex;
-  justify-content: flex-start;
-  gap: 1.5rem;
-}
-
-.stat-item {
+.logo {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
-  padding: 0.5rem 1rem;
-  background-color: #f8fafc;
-  border-radius: 9999px;
-  font-size: 0.875rem;
-  color: #475569;
-  border: 1px solid #f1f5f9;
+  gap: 12px;
+  text-decoration: none;
 }
 
-.stat-label {
-  font-weight: 600;
-  color: #64748b;
+.logo-icon {
+  font-size: 1.8rem;
 }
 
-.stat-value {
-  color: #3b82f6;
+.logo-text {
+  font-size: 1.3rem;
   font-weight: 700;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.main-nav {
+  display: flex;
+  gap: 8px;
+}
+
+.nav-link {
+  padding: 10px 20px;
+  border-radius: 8px;
+  color: #a0a0b0;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ffffff;
+  background: rgba(102, 126, 234, 0.15);
+}
+
+.nav-link.active {
+  color: #ffffff;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.login-btn {
+  padding: 10px 24px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: opacity 0.3s ease, transform 0.2s ease;
+}
+
+.login-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
 }
 
 @media (max-width: 768px) {
-  .stats-row {
+  .header-content {
+    padding: 12px 20px;
     flex-wrap: wrap;
-    gap: 0.75rem;
+    gap: 12px;
+  }
+  
+  .main-nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+  }
+  
+  .logo-text {
+    font-size: 1.1rem;
   }
 }
